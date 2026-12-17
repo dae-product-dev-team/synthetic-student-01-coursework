@@ -1,0 +1,40 @@
+:root {
+  --ink: #1f1b24;
+  --accent: #5b3a7a;
+}
+
+body {
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+img {
+  max-width: 100%;
+}
+
+header {
+  align-items: baseline;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr auto;
+  padding: 1rem;
+}
+
+main {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 1rem;
+}
+
+@media (max-width: 480px) {
+  header,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
